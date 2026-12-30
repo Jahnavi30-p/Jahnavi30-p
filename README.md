@@ -2,7 +2,7 @@
 
 # Jahnavi Brajesh Pandey
 
-**B.Tech Computer Engineering (Minor in Embedded Systems) @ UMIT, SNDT** · **Incoming Deutsche Bank TDI Graduate (2027)**
+**B.Tech Computer Engineering (Minor in Embedded Systems) @ UMIT, SNDT** · **Former TDI Intern @ Deutsche Bank**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/jahnavi-pandey-b6668528b/)
 [![Email](https://img.shields.io/badge/Email-pjahnavi3011%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:pjahnavi3011@gmail.com)
