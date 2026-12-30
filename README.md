@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:1e1b2e,50:6d28d9,100:be185d&height=120&section=header&text=Jahnavi%20Brajesh%20Pandey&fontSize=32&fontColor=ffffff&animation=fadeIn" width="100%" />
+# Jahnavi Brajesh Pandey
 
 **B.Tech Computer Engineering (Minor in Embedded Systems) @ UMIT, SNDT** · **Former TDI Intern @ Deutsche Bank**
 
-[LinkedIn](https://www.linkedin.com/in/jahnavi-pandey-b6668528b/) · [Email](mailto:pjahnavi3011@gmail.com) · [Projects](#flagship-projects) · [Mumbai, India](#leadership--education)
+[LinkedIn](https://www.linkedin.com/in/jahnavi-pandey-b6668528b/) · [Email](mailto:pjahnavi3011@gmail.com) · [Projects](#flagship-projects) · Mumbai, India
 
 </div>
 
@@ -54,9 +54,3 @@
 
 - **SNDT ACM-W Student Chapter:** Vice Chairperson & General Secretary (2024–2026); Technical Representative & Best Representative Awardee (2023–2024). Led technical bootcamps, 40+-student outreach, and the chapter website launch.
 - **Education:** B.Tech in Computer Engineering (Minor in Embedded Systems), UMIT SNDT Women's University (2023–2027, CGPA 8.95/10) · HSC (2023, 71%) · CBSE Grade 10 (2021, 86%).
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:be185d,50:6d28d9,100:1e1b2e&height=40&section=footer" width="100%" />
-
-</div>
