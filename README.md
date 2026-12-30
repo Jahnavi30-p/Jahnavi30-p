@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:0ea5e9&height=130&section=header&text=Jahnavi%20Brajesh%20Pandey&fontSize=34&fontColor=ffffff&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:1e1b2e,50:6d28d9,100:be185d&height=120&section=header&text=Jahnavi%20Brajesh%20Pandey&fontSize=32&fontColor=ffffff&animation=fadeIn" width="100%" />
 
 **B.Tech Computer Engineering (Minor in Embedded Systems) @ UMIT, SNDT** · **Former TDI Intern @ Deutsche Bank**
 
@@ -57,6 +57,6 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1d4ed8,100:0f172a&height=70&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:be185d,50:6d28d9,100:1e1b2e&height=40&section=footer" width="100%" />
 
 </div>
