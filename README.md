@@ -15,11 +15,14 @@
 ## About Me
 Final-year Computer Engineering undergraduate (**CGPA 8.95/10**) focused on backend/messaging diagnostics, AI-assisted tooling, and decentralized verification systems. Completed an 8-week TDI internship at **Deutsche Bank** (Jun–Jul 2026) and served as Vice Chairperson & General Secretary of **SNDT ACM-W**.
 
-## Focus Areas (Self-Assessed)
-- **Systems & Backend Tooling** `██████████░░` Python, Uvicorn, REST/JSON, MCP, Linux/Unix
-- **AI & Applied ML** `█████████░░░` LLM Grounding, RAG/Retrieval, OpenCV, Streamlit
-- **Web & Web3 Engineering** `████████░░░░` React.js, Solidity, Ethereum, IPFS, Firebase
-- **Embedded & Core CS** `████████░░░░` C/C++, Embedded C/C++, Java, SQL
+## Focus Areas
+
+| Domain | Core Stack & Focus |
+| :--- | :--- |
+| **Systems & Backend Tooling** | Python, Uvicorn, REST/JSON, MCP, Linux/Unix |
+| **AI & Applied ML** | OpenCV, Streamlit, Python |
+| **Web & Web3 Engineering** | React.js, Solidity, Ethereum, IPFS, Firebase |
+| **Embedded & Core CS** | C/C++, Embedded C/C++, Java, SQL |
 
 ---
 
@@ -40,7 +43,7 @@ Final-year Computer Engineering undergraduate (**CGPA 8.95/10**) focused on back
 | Project | Overview | Stack |
 | :--- | :--- | :--- |
 | **EduProof** | Decentralized academic integrity & evaluation platform with QR verification and OpenCV exam monitoring | React.js, Solidity, Ethereum, IPFS, Firebase, OpenCV |
-| **College LLM** | Context-grounded study companion with local keyword/regex retrieval, summaries, and Q&A | Python, Streamlit, OpenAI API, NLP, Regex |
+| College LLM | Context-grounded study companion with local keyword/regex retrieval, summaries, and Q&A | Python, Streamlit, OpenAI API, NLP, Regex |
 | **Portfolio** | Responsive personal developer portfolio and project showcase | HTML, CSS, JavaScript |
 
 ---
