@@ -6,7 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0F766E?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jahnavi-pandey-b6668528b/)
 [![Email](https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pjahnavi3011@gmail.com)
-[![Location](https://img.shields.io/badge/Mumbai%2C%20India-1E293B?style=for-the-badge&logo=googlemaps&logoColor=white)](#leadership--education)
+[![Location](https://img.shields.io/badge/Mumbai%2C%20India-1E293B?style=for-the-badge&logo=googlemaps&logoColor=white)](#04-leadership--education)
 
 </div>
 
@@ -53,22 +53,24 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="100%">
       <a href="https://github.com/Jahnavi30-p/Eduproof"><strong>EduProof ↗</strong></a><br />
       <sub>Decentralized academic integrity &amp; evaluation platform with QR verification and OpenCV exam monitoring.</sub><br /><br />
-      <code>React.js</code> &nbsp;<code>Solidity</code> &nbsp;<code>Ethereum</code> &nbsp;<code>IPFS</code> &nbsp;<code>OpenCV</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Jahnavi30-p/portfolio"><strong>portfolio ↗</strong></a><br />
-      <sub>Responsive personal developer portfolio and project showcase built for cross-device compatibility.</sub><br /><br />
-      <code>HTML</code> &nbsp;<code>CSS</code> &nbsp;<code>JavaScript</code>
+      <code>React.js</code> &nbsp;<code>Solidity</code> &nbsp;<code>Ethereum</code> &nbsp;<code>IPFS</code> &nbsp;<code>Firebase</code> &nbsp;<code>OpenCV</code>
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
-      College LLM<br />
+    <td width="100%">
+      <a href="https://github.com/Jahnavi30-p/College_LLM"><strong>College LLM ↗</strong></a><br />
       <sub>Context-grounded study companion with local keyword/regex retrieval, chapter summaries, and Q&amp;A.</sub><br /><br />
       <code>Python</code> &nbsp;<code>Streamlit</code> &nbsp;<code>OpenAI API</code> &nbsp;<code>NLP</code> &nbsp;<code>Regex</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="100%">
+      <a href="https://github.com/Jahnavi30-p/portfolio"><strong>Portfolio ↗</strong></a><br />
+      <sub>Responsive personal developer portfolio and project showcase built for cross-device compatibility.</sub><br /><br />
+      <code>HTML</code> &nbsp;<code>CSS</code> &nbsp;<code>JavaScript</code>
     </td>
   </tr>
 </table>
